@@ -1,0 +1,142 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-47g8-h9i0-j1k2l3m4n5o6",
+    "category": "Food",
+    "amount": 12.50,
+    "description": "Coffee and pastry at local cafe",
+    "date": "2026-04-22T08:30:00.000000"
+  },
+  {
+    "id": "b2c3d4e5-f6g7-48h9-i0j1-k2l3m4n5o6p7",
+    "category": "Transport",
+    "amount": 8.75,
+    "description": "Gas station fill-up",
+    "date": "2026-04-22T10:15:00.000000"
+  },
+  {
+    "id": "c3d4e5f6-g7h8-49i0-j1k2-l3m4n5o6p7q8",
+    "category": "Entertainment",
+    "amount": 15.99,
+    "description": "Movie ticket",
+    "date": "2026-04-22T19:00:00.000000"
+  },
+  {
+    "id": "d4e5f6g7-h8i9-50j0-k1l2-m3n4o5p6q7r8",
+    "category": "Food",
+    "amount": 28.45,
+    "description": "Dinner with friends at Italian restaurant",
+    "date": "2026-04-23T19:30:00.000000"
+  },
+  {
+    "id": "e5f6g7h8-i9j0-51k1-l2m3-n4o5p6q7r8s9",
+    "category": "Groceries",
+    "amount": 65.32,
+    "description": "Weekly groceries shopping",
+    "date": "2026-04-23T14:00:00.000000"
+  },
+  {
+    "id": "f6g7h8i9-j0k1-52l2-m3n4-o5p6q7r8s9t0",
+    "category": "Utilities",
+    "amount": 125.00,
+    "description": "Monthly electricity bill",
+    "date": "2026-04-24T08:00:00.000000"
+  },
+  {
+    "id": "g7h8i9j0-k1l2-53m3-n4o5-p6q7r8s9t0u1",
+    "category": "Health",
+    "amount": 45.00,
+    "description": "Gym membership",
+    "date": "2026-04-24T09:00:00.000000"
+  },
+  {
+    "id": "h8i9j0k1-l2m3-54n4-o5p6-q7r8s9t0u1v2",
+    "category": "Transport",
+    "amount": 22.50,
+    "description": "Uber to airport",
+    "date": "2026-04-24T12:00:00.000000"
+  },
+  {
+    "id": "i9j0k1l2-m3n4-55o5-p6q7-r8s9t0u1v2w3",
+    "category": "Food",
+    "amount": 18.99,
+    "description": "Lunch - Sandwich and drink",
+    "date": "2026-04-25T12:30:00.000000"
+  },
+  {
+    "id": "j0k1l2m3-n4o5-56p6-q7r8-s9t0u1v2w3x4",
+    "category": "Entertainment",
+    "amount": 79.99,
+    "description": "Video game purchase",
+    "date": "2026-04-25T18:45:00.000000"
+  },
+  {
+    "id": "k1l2m3n4-o5p6-57q7-r8s9-t0u1v2w3x4y5",
+    "category": "Clothing",
+    "amount": 89.50,
+    "description": "New running shoes",
+    "date": "2026-04-26T15:20:00.000000"
+  },
+  {
+    "id": "l2m3n4o5-p6q7-58r8-s9t0-u1v2w3x4y5z6",
+    "category": "Food",
+    "amount": 32.15,
+    "description": "Breakfast buffet",
+    "date": "2026-04-26T09:00:00.000000"
+  },
+  {
+    "id": "m3n4o5p6-q7r8-59s9-t0u1-v2w3x4y5z6a7",
+    "category": "Books",
+    "amount": 24.99,
+    "description": "Python programming book",
+    "date": "2026-04-26T16:30:00.000000"
+  },
+  {
+    "id": "n4o5p6q7-r8s9-60t0-u1v2-w3x4y5z6a7b8",
+    "category": "Transport",
+    "amount": 45.00,
+    "description": "Monthly bus pass",
+    "date": "2026-04-27T10:00:00.000000"
+  },
+  {
+    "id": "o5p6q7r8-s9t0-61u1-v2w3-x4y5z6a7b8c9",
+    "category": "Food",
+    "amount": 56.75,
+    "description": "Dinner at steakhouse",
+    "date": "2026-04-27T20:00:00.000000"
+  },
+  {
+    "id": "p6q7r8s9-t0u1-62v2-w3x4-y5z6a7b8c9d0",
+    "category": "Health",
+    "amount": 35.00,
+    "description": "Doctor's office visit copay",
+    "date": "2026-04-27T11:30:00.000000"
+  },
+  {
+    "id": "q7r8s9t0-u1v2-63w3-x4y5-z6a7b8c9d0e1",
+    "category": "Groceries",
+    "amount": 52.48,
+    "description": "Mid-week grocery shopping",
+    "date": "2026-04-27T15:00:00.000000"
+  },
+  {
+    "id": "r8s9t0u1-v2w3-64x4-y5z6-a7b8c9d0e1f2",
+    "category": "Entertainment",
+    "amount": 25.00,
+    "description": "Concert ticket",
+    "date": "2026-04-28T18:00:00.000000"
+  },
+  {
+    "id": "s9t0u1v2-w3x4-65y5-z6a7-b8c9d0e1f2g3",
+    "category": "Food",
+    "amount": 14.32,
+    "description": "Snacks and drinks",
+    "date": "2026-04-28T14:00:00.000000"
+  },
+  {
+    "id": "t0u1v2w3-x4y5-66z6-a7b8-c9d0e1f2g3h4",
+    "category": "Utilities",
+    "amount": 85.50,
+    "description": "Water and internet bill",
+    "date": "2026-04-28T10:00:00.000000"
+  }
+]
